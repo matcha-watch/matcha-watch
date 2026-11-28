@@ -1,7 +1,7 @@
-run #2837 | Paris 28 Nov 18:00 | Tokyo 29 Nov 02:00 | trigger: schedule | utc 2026-11-28 17:00
+run #2838 | Paris 28 Nov 18:06 | Tokyo 29 Nov 02:06 | trigger: workflow_dispatch | utc 2026-11-28 17:06
 
 [info] Checking: Matcha Isuzu (五十鈴) from Marukyu Koyamaen English shop
-[info]   HTTP 200, 108539 bytes
+[info]   HTTP 200, 108526 bytes
 [info]   In stock, but already reported earlier. Available sizes: 40g (SKU 1191040C1, ¥2,520), 100g (SKU 1191100C1, ¥5,650), 100g (SKU 1F43100C6, ¥5,340)
 [info] Checking: Matcha Wako (和光) from Marukyu Koyamaen English shop
 [info]   HTTP 200, 112171 bytes
